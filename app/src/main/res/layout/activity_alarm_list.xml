@@ -1,0 +1,39 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:context=".AlarmListActivity">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="รายการนาฬิกาปลุก"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="16dp" />
+
+    <TextView
+        android:id="@+id/studentInfoText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="ชื่อนักศึกษา: นางสาวอาณดา แก้วประพันธ์\nรหัสนักศึกษา: 6604101401"
+        android:textSize="16sp"
+        android:layout_marginBottom="16dp" />
+
+    <ListView
+        android:id="@+id/alarmsListView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <Button
+        android:id="@+id/backButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="กลับไปหน้าหลัก"
+        android:layout_marginTop="16dp" />
+
+</LinearLayout>

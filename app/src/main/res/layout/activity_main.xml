@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="แอปพลิเคชันนาฬิกาปลุก"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="24dp" />
+
+    <TextView
+        android:id="@+id/studentInfoText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="ชื่อนักศึกษา: นางสาวอาณดา แก้วประพันธ์\nรหัสนักศึกษา: 6604101401"
+        android:textSize="16sp"
+        android:layout_marginBottom="24dp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="ชื่อการปลุก:" />
+
+    <EditText
+        android:id="@+id/nameEditText"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="เช่น ตื่นเรียน, ไปทำงาน"
+        android:inputType="textCapSentences"
+        android:layout_marginBottom="16dp" />
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="ชั่วโมง (0-23):" />
+
+            <EditText
+                android:id="@+id/hourEditText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="0-23"
+                android:inputType="number"
+                android:maxLength="2" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="นาที (0-59):" />
+
+            <EditText
+                android:id="@+id/minuteEditText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="0-59"
+                android:inputType="number"
+                android:maxLength="2" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/setAlarmButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="ตั้งนาฬิกาปลุก"
+        android:layout_marginTop="24dp" />
+
+    <Button
+        android:id="@+id/viewAlarmsButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="ดูนาฬิกาปลุกทั้งหมด"
+        android:layout_marginTop="8dp" />
+
+    <Button
+        android:id="@+id/exitButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="ออกจากโปรแกรม"
+        android:layout_marginTop="8dp" />
+
+</LinearLayout>
